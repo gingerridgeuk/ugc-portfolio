@@ -3775,22 +3775,44 @@ h2 + p {
   aspect-ratio: 3 / 4;
 }
 
-/* Hazy May - row of three smaller pieces (carousel + reels) */
+/* Hazy May - collaborations: row of three carousels, row of three reels */
+.hazy-page .hazy-projects--three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.6rem;
+}
+
 .hazy-page .hazy-video-features--three {
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  max-width: 1040px;
-  gap: 2rem;
-  align-items: end;
+  max-width: none;
+  gap: 1.6rem;
+  margin-top: 4.5rem;
 }
 
 @media (max-width: 767px) {
-  .hazy-page .hazy-video-features--three {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 2.5rem 0.8rem;
-    align-items: start;
+  .hazy-page .hazy-projects--three {
+    grid-template-columns: 1fr;
+    gap: 3rem;
   }
 
-  .hazy-page .hazy-video-features--three > .hazy-video-feature:first-child {
-    grid-column: 1 / -1;
+  /* Reels become a swipeable strip on phones */
+  .hazy-page .hazy-video-features--three {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 72%;
+    gap: 0.8rem;
+    margin: 3rem -1.5rem 0;
+    padding: 0 1.5rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-left: 1.5rem;
+    scrollbar-width: none;
+  }
+
+  .hazy-page .hazy-video-features--three::-webkit-scrollbar {
+    display: none;
+  }
+
+  .hazy-page .hazy-video-features--three > .hazy-video-feature {
+    scroll-snap-align: start;
   }
 }
