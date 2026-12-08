@@ -432,3 +432,39 @@ document.querySelectorAll('[data-carousel]').forEach((carousel) => {
 
     showSlide(currentSlide);
 });
+
+// ================================
+// COPY EMAIL ADDRESS
+// ================================
+
+document.querySelectorAll('[data-copy-email]').forEach(button => {
+    button.addEventListener('click', async () => {
+        const email = button.dataset.copyEmail;
+        let copied = false;
+
+        try {
+            await navigator.clipboard.writeText(email);
+            copied = true;
+        } catch (e) {
+            // Fallback for older browsers
+            const field = document.createElement('textarea');
+            field.value = email;
+            field.setAttribute('readonly', '');
+            field.style.position = 'absolute';
+            field.style.left = '-9999px';
+            document.body.appendChild(field);
+            field.select();
+            try { copied = document.execCommand('copy'); } catch (err) { copied = false; }
+            field.remove();
+        }
+
+        if (copied) {
+            button.textContent = 'Copied';
+            button.classList.add('is-copied');
+            setTimeout(() => {
+                button.textContent = 'Copy';
+                button.classList.remove('is-copied');
+            }, 2000);
+        }
+    });
+});
