@@ -3769,3 +3769,8 @@ h2 + p {
     margin: -2.8rem auto 4rem;
   }
 }
+
+/* Hazy May - portrait (3:4) carousels, e.g. stays */
+.hazy-page .hazy-project-media--portrait {
+  aspect-ratio: 3 / 4;
+}
