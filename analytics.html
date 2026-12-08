@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <title>Hazy May · Audience Insights</title>
+    <meta name="description" content="Hazy May audience insights: Instagram reach, audience demographics and content performance.">
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="analytics.css">
+</head>
+
+<body class="hazy-page analytics-page">
+
+    <header class="page-header">
+        <a href="hazy-may.html" class="back-link" aria-label="Back to Hazy May">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M15 10H5M5 10L10 5M5 10L10 15"/>
+            </svg>
+            Hazy May
+        </a>
+    </header>
+
+    <main>
+
+        <!-- INTRO -->
+        <section class="an-intro" aria-labelledby="an-title">
+
+            <p class="hazy-eyebrow">Behind the content</p>
+
+            <h1 id="an-title" class="an-title">The numbers <em>speak.</em></h1>
+
+            <p class="an-intro-text">
+                A look at who watches, where they are and how they respond to what I share.
+                Every figure here comes directly from my Instagram Insights.
+            </p>
+
+            <p class="an-period" data-period>Instagram Insights · 30-day period</p>
+
+        </section>
+
+
+        <!-- 01 · HEADLINE FIGURES -->
+        <section class="an-section" aria-labelledby="an-s1">
+
+            <div class="hazy-section-heading">
+                <p class="hazy-section-number">01</p>
+                <h2 id="an-s1">At a Glance</h2>
+                <p>Totals across all my content over the 30-day period.</p>
+            </div>
+
+            <div class="an-headline" data-reveal>
+                <div class="an-figure">
+                    <span class="an-figure-value" data-count="views">386,742</span>
+                    <span class="an-figure-label">Views</span>
+                </div>
+                <div class="an-figure">
+                    <span class="an-figure-value" data-count="reach">128,416</span>
+                    <span class="an-figure-label">Accounts reached</span>
+                </div>
+                <div class="an-figure">
+                    <span class="an-figure-value" data-count="interactions">8,364</span>
+                    <span class="an-figure-label">Interactions</span>
+                </div>
+                <div class="an-figure">
+                    <span class="an-figure-value" data-count="netFollowers" data-prefix="+">+1,214</span>
+                    <span class="an-figure-label">Net new followers</span>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- 02 · BEYOND MY FOLLOWERS -->
+        <section class="an-section an-discovery" aria-labelledby="an-s2">
+
+            <div class="hazy-section-heading">
+                <p class="hazy-section-number">02</p>
+                <h2 id="an-s2">Beyond My Followers</h2>
+                <p>Most of my views come from people who don't follow me yet, so content reaches new audiences as well as an established one.</p>
+            </div>
+
+            <div class="an-split" data-reveal>
+                <div class="an-split-figures">
+                    <div class="an-split-item an-split-item--accent">
+                        <span class="an-split-value" data-count="nonFollowersPct" data-decimals="1" data-suffix="%">71.6%</span>
+                        <span class="an-figure-label">of views from non-followers</span>
+                    </div>
+                    <div class="an-split-item">
+                        <span class="an-split-value" data-count="followersPct" data-decimals="1" data-suffix="%">28.4%</span>
+                        <span class="an-figure-label">of views from followers</span>
+                    </div>
+                </div>
+
+                <div class="an-split-bar" role="img" aria-label="Views: 71.6% non-followers, 28.4% followers">
+                    <span class="an-split-fill" data-split-fill></span>
+                </div>
+            </div>
+
+            <div class="an-minor" data-reveal>
+                <div class="an-minor-item">
+                    <span class="an-minor-value" data-count="engaged">6,218</span>
+                    <span class="an-figure-label">Accounts engaged</span>
+                </div>
+                <div class="an-minor-item">
+                    <span class="an-minor-value" data-count="profileVisits">5,782</span>
+                    <span class="an-figure-label">Profile visits</span>
+                </div>
+                <div class="an-minor-item">
+                    <span class="an-minor-value" data-count="linkTaps">846</span>
+                    <span class="an-figure-label">External link taps</span>
+                </div>
+                <div class="an-minor-item">
+                    <span class="an-minor-value" data-count="newFollowers">1,326</span>
+                    <span class="an-figure-label">New followers</span>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- 03 · WHO'S WATCHING -->
+        <section class="an-section" aria-labelledby="an-s3">
+
+            <div class="hazy-section-heading">
+                <p class="hazy-section-number">03</p>
+                <h2 id="an-s3">Who's Watching</h2>
+                <p>A predominantly female, 25–44 audience, concentrated in the UK and the North of England.</p>
+            </div>
+
+            <div class="an-demo" data-reveal>
+
+                <div class="an-tabs" role="tablist" aria-label="Audience breakdown">
+                    <button class="an-tab" role="tab" id="tab-age" aria-controls="an-demo-panel" aria-selected="true" data-demo="age">Age</button>
+                    <button class="an-tab" role="tab" id="tab-gender" aria-controls="an-demo-panel" aria-selected="false" tabindex="-1" data-demo="gender">Gender</button>
+                    <button class="an-tab" role="tab" id="tab-countries" aria-controls="an-demo-panel" aria-selected="false" tabindex="-1" data-demo="countries">Countries</button>
+                    <button class="an-tab" role="tab" id="tab-cities" aria-controls="an-demo-panel" aria-selected="false" tabindex="-1" data-demo="cities">Cities</button>
+                </div>
+
+                <div class="an-demo-body" id="an-demo-panel" role="tabpanel" aria-labelledby="tab-age" tabindex="0">
+                    <div class="an-demo-callout">
+                        <span class="an-demo-callout-value" data-demo-callout-value>73.2%</span>
+                        <span class="an-demo-callout-label" data-demo-callout-label>of my audience is aged 25–44</span>
+                    </div>
+                    <ul class="an-bars" data-demo-bars aria-live="polite"></ul>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- YORKSHIRE FEATURE -->
+        <section class="an-yorkshire" aria-labelledby="an-yorks">
+
+            <div class="an-yorkshire-inner" data-reveal>
+
+                <div class="an-yorkshire-lead">
+                    <p class="an-yorkshire-kicker">Close to home</p>
+                    <h2 id="an-yorks" class="visually-hidden">Yorkshire audience</h2>
+                    <span class="an-yorkshire-value" data-count="yorkshireTotal" data-decimals="1" data-suffix="%">29.1%</span>
+                    <p class="an-yorkshire-text">
+                        of my audience is based in Yorkshire, a strong local following
+                        for venues, events and lifestyle brands across the region.
+                    </p>
+                </div>
+
+                <ol class="an-yorkshire-list" data-yorkshire-list></ol>
+
+            </div>
+
+        </section>
+
+
+        <!-- 04 · CONTENT THAT CONNECTS -->
+        <section class="an-section" aria-labelledby="an-s4">
+
+            <div class="hazy-section-heading">
+                <p class="hazy-section-number">04</p>
+                <h2 id="an-s4">Content That Connects</h2>
+                <p>Over a quarter of all interactions are saves and shares, the signals that show people want to keep content or pass it on.</p>
+            </div>
+
+            <div class="an-engage" data-reveal>
+
+                <p class="an-subhead">How people interact <span class="an-subhead-note">· All content, 30 days</span></p>
+
+                <div class="an-stack" data-engage-stack aria-hidden="true"></div>
+
+                <ul class="an-engage-legend" data-engage-legend></ul>
+
+                <p class="an-engage-detail" data-engage-detail aria-live="polite"></p>
+
+            </div>
+
+            <div class="an-typical" data-reveal>
+
+                <p class="an-subhead">A typical post</p>
+
+                <div class="an-typical-grid" data-typical-grid></div>
+
+                <p class="an-note" data-typical-note>Median across five sampled posts.</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- 05 · CONTACT -->
+        <section class="hazy-contact an-contact" aria-labelledby="an-s5">
+
+            <p class="hazy-section-number">05</p>
+
+            <h2 id="an-s5">Let's work together.</h2>
+
+            <p>
+                For collaborations, campaigns, events and partnership enquiries,
+                get in touch for availability and rates.
+            </p>
+
+            <div class="hazy-contact-actions">
+                <a href="mailto:hi@hazymay.co.uk" class="btn btn-primary">hi@hazymay.co.uk</a>
+            </div>
+
+            <a href="hazy-may.html" class="an-return">← Back to Hazy May</a>
+
+        </section>
+
+        <p class="an-source" data-source>Source: Instagram Insights · 30-day period · Figures updated manually</p>
+
+    </main>
+
+    <script src="script.js"></script>
+    <script src="analytics.js"></script>
+
+</body>
+</html>
