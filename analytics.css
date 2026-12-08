@@ -108,6 +108,10 @@
   color: var(--hazy-muted);
 }
 
+.analytics-page .an-subhead-note {
+  color: var(--hazy-muted);
+}
+
 /* Reveal: only hidden once JavaScript is running, so content
    is always visible if scripts fail. */
 .an-js .analytics-page [data-reveal] {
