@@ -3816,3 +3816,57 @@ h2 + p {
     scroll-snap-align: start;
   }
 }
+
+/* ==========================================
+   EMAIL ADDRESS + COPY BUTTON (all pages)
+   ========================================== */
+
+.email-copy,
+.hazy-contact > p.email-copy,
+.cta-section p.email-copy {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.9rem;
+  max-width: none;
+  margin: 0 auto;
+  padding: 1.8rem 0 0;
+  font-family: "DM Sans", sans-serif;
+  font-size: 0.82rem;
+  line-height: 1.4;
+  letter-spacing: 0.04em;
+  color: #847b72;
+}
+
+.email-copy-address {
+  -webkit-user-select: all;
+  user-select: all;
+  color: #28231f;
+}
+
+.email-copy-btn {
+  min-height: 32px;
+  padding: 0.3rem 0.8rem;
+  border: 1px solid currentColor;
+  border-radius: 0;
+  background: transparent;
+  cursor: pointer;
+  font-family: "DM Sans", sans-serif;
+  font-size: 0.58rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #847b72;
+  transition: color 200ms ease, border-color 200ms ease;
+}
+
+.email-copy-btn:hover,
+.email-copy-btn.is-copied {
+  color: #28231f;
+}
+
+.email-copy-btn:focus-visible {
+  outline: 1px solid #28231f;
+  outline-offset: 3px;
+}
